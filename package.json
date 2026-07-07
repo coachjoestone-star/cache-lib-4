@@ -1,0 +1,10 @@
+{
+  "name": "cache-lib-4",
+  "version": "0.1.0",
+  "description": "Small CommonJS LRU cache library",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/cache.test.js"
+  },
+  "license": "MIT"
+}
